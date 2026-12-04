@@ -53,8 +53,8 @@ The mod uses vanilla armor values. No changes to what each material provides:
 
 ## Requirements
 
-- Minecraft 26.2
-- Fabric Loader 0.19.3+
+- Minecraft 26.3
+- Fabric Loader 0.19.5+
 - Fabric API
 
 ## Installation
